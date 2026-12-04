@@ -1,6 +1,9 @@
 {
-  "agent_status": "outside_window",
+  "agent_status": "active_no_signal",
   "signal": "NONE",
-  "message": "Outside trading window",
-  "updated_at": "2026-12-03 07:22:29 IST"
+  "nifty_close": 25651.55,
+  "ema_fast": 25635.21,
+  "ema_slow": 25617.44,
+  "message": "No crossover signal right now",
+  "updated_at": "2026-12-04 09:31:48 IST"
 }
